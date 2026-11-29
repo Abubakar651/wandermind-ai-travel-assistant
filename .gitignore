@@ -1,0 +1,16 @@
+# Environment & secrets
+.env
+
+# Local assessment & personal prep docs
+Abu_Bakar_Iqubal.docx
+AARUDHRA_Task9_Defense_Prep_Guide.pdf
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
